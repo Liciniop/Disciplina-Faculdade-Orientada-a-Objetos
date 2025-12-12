@@ -1,0 +1,6 @@
+Diagrama UML de relacionamento de classes em www.everton.mat.br/comercio.png
+ bases das aulas Criação de classes  Ecommerce
+
+< Disciplina  Orientada a Objetos >
+
+Conceitos do paradigma da programação orientada a objetos.  Abstração. Introdução a classes e objetos. Agregação e Composição de objetos. Encapsulamento Herança. Polimorfismo. Tratamento de Exceções. Projeto orientado a objetos. Linguagem de programação orientada a objetos.

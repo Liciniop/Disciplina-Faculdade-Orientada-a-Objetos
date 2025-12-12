@@ -1,0 +1,59 @@
+Download do aplicativo git bash (versao portable para windows):
+	https://git-scm.com/downloads/win
+	https://github.com/git-for-windows/git/releases/download/v2.51.0.windows.2/PortableGit-2.51.0.2-64-bit.7z.exe
+
+Leitor de PDF e CHM:
+	https://www.sumatrapdfreader.org/free-pdf-reader
+	https://www.sumatrapdfreader.org/dl/rel/3.5.2/SumatraPDF-3.5.2-64.zip
+
+Leitor e editor de Markdown:
+	https://kde.github.io/ghostwriter/
+	https://github.com/KDE/ghostwriter
+	https://github.com/KDE/ghostwriter/releases/download/2.1.6/ghostwriter_2.1.6_win64_portable.zip
+
+Git com interface mais amigavel e também icones sobre diretórios e arqiuvos
+	https://tortoisegit.org/ (oficial)
+	https://tortoisegit.org/download/
+	
+	https://github.com/dirkarnez/tortoisegit-portable (versao portable)
+
+
+# Clonando o projeto
+# https://git-scm.com/docs/git-clone
+git clone https://github.com/KyryIx/programacao_java.git
+
+# Criando um branch e mundando para ele
+# https://git-scm.com/docs/git-checkout
+git checkout -b dev
+
+# Olhando os arquivos que estão ou não rastreados ou atualizados
+# https://git-scm.com/docs/git-status
+git status
+
+# Adicionando arquivos para ser rastreados ou atualizados
+# https://git-scm.com/docs/git-add
+git add git_commands.txt
+
+# Commitando as atualizações
+# https://git-scm.com/docs/git-commit
+git commit -m "Arquivos de inicializacao do repositorio"
+
+# Subindo as atualizações para o repositorio e o branch
+# https://git-scm.com/docs/git-push
+git push origin dev
+
+# Baixando autualizações do repositorio e branch
+# https://git-scm.com/docs/git-pull
+git pull origin dev
+
+# Para ignorar alguns arquivos ao comando git status, crie o arquivos
+# .gitignore e coloque os arquivos ou diretórios
+# https://git-scm.com/docs/gitignore
+
+# Apagando um brach no repositorio remoto
+# https://git-scm.com/docs/git-push
+git push origin --delete dev
+
+# Removendo excluindo arquivos de commit antes de subir para repositorio
+# https://git-scm.com/docs/git-rm
+git rm --force file.png
